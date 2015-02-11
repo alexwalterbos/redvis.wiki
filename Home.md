@@ -18,3 +18,5 @@ After opening a browser window with the correct url (`localhost:8000` or the one
 The center field lets you state the maximum number of subreddits to retrieve a diagram for. On [baft.asuscomm.com:8000](baft.asuscomm.com:8000), this is capped to 100, as not to overload the server. If the script cannot find any more subreddits related to the provided subreddit, it will simply return that dataset.
 
 The left-most field lets us specify a minimum number of edges each relation needs. This means that if it is set to 10, and only 9 users are shared for a specific relation, this relation is ignored in our diagram.
+
+Once the fields have been set (all have default values, so it's not needed to set every one of them), pressing update will request the server to calculate a new dependency matrix. As mentioned earlier, this might take a bit to compute, but it will result in a Chord Diagram presented to the user for the subreddit they requested.
