@@ -9,7 +9,7 @@ Second, the server needs to be hosted. For this, another Python script is provid
 
 # Viewing RedVis
 
-Because crawling Reddit for several days before the data can be viewed is not possible for some, or simply not desired, we have set up a server with crawling data provided. This server can be accessed on [baft.asuscomm.com:8000](baft.asuscomm.com:8000). 
+Because crawling Reddit for several days before the data can be viewed is not possible for some, or simply not desired, we have set up a server with crawling data provided. ~~This server can be accessed on [baft.asuscomm.com:8000](baft.asuscomm.com:8000).~~ Due to issues with security, this host has been taken offline. The program can still be hosted locally.
 
 **Note**: The program is extremely CPU-limited, and the server provided is not the fastest, so retrieving results can take up to a minute. Another approach would be to grab the `results.json` from that server and run it locally. To do this, follow these steps:
 
